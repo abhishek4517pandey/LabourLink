@@ -1,0 +1,22 @@
+[
+  {
+    "file": "frontend\\src\\pages\\CustomerDashboard.jsx",
+    "invalid": [
+      "FaHome",
+      "FaSearchengin as FaSearch"
+    ],
+    "names": [
+      "FaChevronLeft",
+      "FaChevronRight",
+      "FaHome",
+      "FaSearchengin as FaSearch",
+      "FaCalendarCheck",
+      "FaCommentDots",
+      "FaHeart",
+      "FaBell",
+      "FaUserGear",
+      "FaRightFromBracket",
+      "FaLightbulb"
+    ]
+  }
+]
